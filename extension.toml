@@ -1,0 +1,20 @@
+id = "unicode-converter"
+name = "Unicode to Text Converter"
+description = "Convert text <-> Unicode escape sequences using Java"
+version = "0.1.0"
+authors = ["aliiadev"]
+repository = "https://github.com/aliiadev/unicode-converter"
+
+[[commands]]
+name = "Convert: Text to Unicode"
+scope = "editor"
+cmd = "java -cp scripts TextToUnicode"
+input = "selection"
+output = "replace"
+
+[[commands]]
+name = "Convert: Unicode to Text"
+scope = "editor"
+cmd = "java -cp scripts UnicodeToText"
+input = "selection"
+output = "replace"
